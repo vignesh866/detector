@@ -1,0 +1,6 @@
+streamlit
+deep-translator
+nltk
+pytesseract
+scikit-learn
+Pillow
